@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Lactigo</title>
+<link rel="icon" href="img/logo/lactigo_simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo"></a>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html" class="activa">Contacto</a></li>
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+    </ul>
+  </nav>
+  <div class="nav-right">
+    <span id="zona-sesion"><a href="registro.html">Registro</a> <span class="separador">|</span></span>
+    <a href="carrito.html">Carrito (<span id="carrito-contador">0</span>)</a>
+  </div>
+</header>
+
+<p class="aviso-demo">Sitio de demostración escolar — los pagos y el registro son simulados.</p>
+
+<h1 class="contenedor">Contáctanos</h1>
+
+<div class="layout-contacto">
+  <div class="formulario-contacto">
+    <h3>FORMULARIO DE CONTACTO</h3>
+    <form id="form-contacto" novalidate>
+      <div class="campo">
+        <label for="c-nombre">Nombre completo</label>
+        <input type="text" id="c-nombre" required>
+      </div>
+      <div class="campo">
+        <label for="c-correo">Correo electrónico</label>
+        <input type="email" id="c-correo" required>
+      </div>
+      <div class="campo">
+        <label for="c-asunto">Asunto</label>
+        <input type="text" id="c-asunto" required>
+      </div>
+      <div class="campo">
+        <label for="c-mensaje">Mensaje</label>
+        <textarea id="c-mensaje" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primario">Enviar mensaje</button>
+      <div id="resultado-contacto"></div>
+    </form>
+  </div>
+
+  <div class="info-contacto">
+    <div>
+      <h3>Teléfono</h3>
+      <p>55 6708 1352</p>
+    </div>
+    <div>
+      <h3>Correo electrónico</h3>
+      <p>ayavpn.2025@gmail.com</p>
+    </div>
+    <div>
+      <h3>Redes sociales</h3>
+      <p><a href="#">Facebook</a> · <a href="#">Instagram</a></p>
+    </div>
+    <div>
+      <h3>Ubicación</h3>
+      <p>Ciudad de México</p>
+      <div class="mapa-contacto">
+        <iframe src="https://www.google.com/maps?q=Ciudad%20de%20M%C3%A9xico&output=embed" loading="lazy" title="Mapa de Ciudad de México"></iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="contenedor footer-cols">
+    <div>
+      <img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo">
+      <p>Lácteos frescos que van contigo</p>
+      <p>© 2026 Lactigo</p>
+    </div>
+    <div>
+      <h3>Enlaces</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Síguenos</h3>
+      <p><a href="#">Facebook</a> · <a href="#">Instagram</a></p>
+      <p><a href="mailto:ayavpn.2025@gmail.com">ayavpn.2025@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <a href="politica-devoluciones.html">Política de devoluciones</a> ·
+    <a href="politica-privacidad.html">Política de privacidad</a> ·
+    <a href="condiciones-compra.html">Condiciones de compra</a>
+  </div>
+</footer>
+
+<script src="js/carrito-datos.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contacto.js"></script>
+</body>
+</html>

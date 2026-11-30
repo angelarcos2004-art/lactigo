@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo — Lactigo</title>
+<link rel="icon" href="img/logo/lactigo_simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo"></a>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" class="activa">Catálogo</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+    </ul>
+  </nav>
+  <div class="nav-right">
+    <span id="zona-sesion"><a href="registro.html">Registro</a> <span class="separador">|</span></span>
+    <a href="carrito.html">Carrito (<span id="carrito-contador">0</span>)</a>
+  </div>
+</header>
+
+<p class="aviso-demo">Sitio de demostración escolar — los pagos y el registro son simulados.</p>
+
+<form class="barra-busqueda" id="form-busqueda">
+  <input type="text" id="campo-busqueda" placeholder="Buscar productos…">
+  <button type="submit" class="btn btn-primario">Buscar</button>
+</form>
+
+<div class="layout-catalogo contenedor">
+  <aside class="panel-filtros">
+    <h3>CATEGORÍAS</h3>
+    <fieldset id="filtro-categorias">
+      <label><input type="checkbox" value="Leches"> Leches</label>
+      <label><input type="checkbox" value="Yogures"> Yogures</label>
+      <label><input type="checkbox" value="Quesos"> Quesos</label>
+      <label><input type="checkbox" value="Cremas y untables"> Cremas y untables</label>
+      <label><input type="checkbox" value="Dulces de leche"> Dulces de leche</label>
+      <label><input type="checkbox" value="Helados y paletas"> Helados y paletas</label>
+    </fieldset>
+
+    <h3>FILTROS</h3>
+    <p style="font-weight:700; margin-bottom:6px;">Precio</p>
+    <fieldset id="filtro-precio">
+      <label><input type="checkbox" value="menos-50"> Menos de $50</label>
+      <label><input type="checkbox" value="50-150"> $50 a $150</label>
+      <label><input type="checkbox" value="mas-150"> Más de $150</label>
+    </fieldset>
+    <p style="font-weight:700; margin-bottom:6px;">Presentación</p>
+    <fieldset id="filtro-presentacion">
+      <label><input type="checkbox" value="Botella / litro"> Botella / litro</label>
+      <label><input type="checkbox" value="Pieza / gramos"> Pieza / gramos</label>
+      <label><input type="checkbox" value="Sin lactosa"> Sin lactosa</label>
+    </fieldset>
+    <button class="btn btn-primario" id="btn-aplicar-filtros">Aplicar filtros</button>
+  </aside>
+
+  <section class="resultados-catalogo">
+    <div class="barra-orden">
+      Ordenar por:
+      <select id="select-orden">
+        <option value="vendidos">Más vendidos</option>
+        <option value="precio-asc">Precio menor a mayor</option>
+        <option value="precio-desc">Precio mayor a menor</option>
+        <option value="nombre">Nombre A-Z</option>
+      </select>
+    </div>
+    <div class="grid-productos col-3" id="grid-catalogo"></div>
+    <div class="paginacion" id="paginacion-catalogo"></div>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="contenedor footer-cols">
+    <div>
+      <img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo">
+      <p>Lácteos frescos que van contigo</p>
+      <p>© 2026 Lactigo</p>
+    </div>
+    <div>
+      <h3>Enlaces</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Síguenos</h3>
+      <p><a href="#">Facebook</a> · <a href="#">Instagram</a></p>
+      <p><a href="mailto:ayavpn.2025@gmail.com">ayavpn.2025@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <a href="politica-devoluciones.html">Política de devoluciones</a> ·
+    <a href="politica-privacidad.html">Política de privacidad</a> ·
+    <a href="condiciones-compra.html">Condiciones de compra</a>
+  </div>
+</footer>
+
+<script src="js/productos.js"></script>
+<script src="js/carrito-datos.js"></script>
+<script src="js/common.js"></script>
+<script src="js/catalogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preguntas frecuentes — Lactigo</title>
+<link rel="icon" href="img/logo/lactigo_simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo"></a>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="preguntas-frecuentes.html" class="activa">Preguntas frecuentes</a></li>
+    </ul>
+  </nav>
+  <div class="nav-right">
+    <span id="zona-sesion"><a href="registro.html">Registro</a> <span class="separador">|</span></span>
+    <a href="carrito.html">Carrito (<span id="carrito-contador">0</span>)</a>
+  </div>
+</header>
+
+<p class="aviso-demo">Sitio de demostración escolar — los pagos y el registro son simulados.</p>
+
+<h1 class="contenedor">Preguntas frecuentes</h1>
+
+<div class="buscador-faq">
+  <input type="text" id="buscador-faq" placeholder="Buscar una pregunta…">
+</div>
+
+<div class="grid-faq">
+  <div class="bloque-faq">
+    <h2>PEDIDOS Y PAGOS</h2>
+    <details class="pregunta" open>
+      <summary>¿Cómo hago un pedido?</summary>
+      <p>Elige tus productos, agrégalos al carrito y paga en línea.</p>
+    </details>
+    <details class="pregunta" open>
+      <summary>¿Qué formas de pago aceptan?</summary>
+      <p>Tarjeta de crédito y de débito.</p>
+    </details>
+  </div>
+
+  <div class="bloque-faq">
+    <h2>ENVÍOS Y ENTREGAS</h2>
+    <details class="pregunta" open>
+      <summary>¿Cuánto tarda mi pedido?</summary>
+      <p>Buscamos entregarlo en menos de 24 horas.</p>
+    </details>
+    <details class="pregunta" open>
+      <summary>¿A qué zonas entregan?</summary>
+      <p>A toda la Ciudad de México.</p>
+    </details>
+  </div>
+
+  <div class="bloque-faq">
+    <h2>PRODUCTOS</h2>
+    <details class="pregunta" open>
+      <summary>¿Tienen opciones sin lactosa?</summary>
+      <p>Sí, contamos con leche deslactosada.</p>
+    </details>
+    <details class="pregunta" open>
+      <summary>¿Cómo llegan los helados?</summary>
+      <p>Congelados, en hieleras especiales.</p>
+    </details>
+  </div>
+
+  <div class="bloque-faq" id="suscripcion-botellas">
+    <h2>SUSCRIPCIÓN Y BOTELLAS</h2>
+    <details class="pregunta" open>
+      <summary>¿Cómo funciona la suscripción?</summary>
+      <p>Recibes tus lácteos cada semana con descuento.</p>
+    </details>
+    <details class="pregunta" open>
+      <summary>¿Qué hago con las botellas?</summary>
+      <p>Entrégalas vacías y limpias al repartidor y recibe un cupón de descuento.</p>
+    </details>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="contenedor footer-cols">
+    <div>
+      <img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo">
+      <p>Lácteos frescos que van contigo</p>
+      <p>© 2026 Lactigo</p>
+    </div>
+    <div>
+      <h3>Enlaces</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Síguenos</h3>
+      <p><a href="#">Facebook</a> · <a href="#">Instagram</a></p>
+      <p><a href="mailto:ayavpn.2025@gmail.com">ayavpn.2025@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <a href="politica-devoluciones.html">Política de devoluciones</a> ·
+    <a href="politica-privacidad.html">Política de privacidad</a> ·
+    <a href="condiciones-compra.html">Condiciones de compra</a>
+  </div>
+</footer>
+
+<script src="js/carrito-datos.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/common.js"></script>
+<script src="js/faq.js"></script>
+</body>
+</html>

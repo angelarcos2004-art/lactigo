@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crear cuenta — Lactigo</title>
+<link rel="icon" href="img/logo/lactigo_simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo"></a>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+    </ul>
+  </nav>
+  <div class="nav-right">
+    <span id="zona-sesion"><a href="registro.html" class="activa">Registro</a> <span class="separador">|</span></span>
+    <a href="carrito.html">Carrito (<span id="carrito-contador">0</span>)</a>
+  </div>
+</header>
+
+<p class="aviso-demo">Sitio de demostración escolar — los pagos y el registro son simulados.</p>
+
+<div class="tarjeta-cuenta" id="tarjeta-registro">
+  <h1>CREAR CUENTA</h1>
+  <form id="form-registro" novalidate>
+    <div class="campo">
+      <label for="r-nombre">Nombre completo</label>
+      <input type="text" id="r-nombre" required>
+    </div>
+    <div class="campo">
+      <label for="r-correo">Correo electrónico</label>
+      <input type="email" id="r-correo" required>
+    </div>
+    <div class="campo">
+      <label for="r-password">Contraseña</label>
+      <input type="password" id="r-password" required minlength="6">
+    </div>
+    <div class="campo">
+      <label for="r-password2">Confirmar contraseña</label>
+      <input type="password" id="r-password2" required minlength="6">
+    </div>
+    <div class="campo-check">
+      <input type="checkbox" id="r-terminos" required>
+      <label for="r-terminos">Acepto los términos y la <a href="politica-privacidad.html">política de privacidad</a></label>
+    </div>
+    <p id="error-registro" class="mensaje-error" style="display:none;"></p>
+    <button type="submit" class="btn btn-primario">Registrarme</button>
+  </form>
+  <p class="cambio-formulario">¿Ya tienes cuenta? <a href="#" id="link-ir-login">Inicia sesión</a></p>
+</div>
+
+<div class="tarjeta-cuenta" id="tarjeta-login" style="display:none;">
+  <h1>INICIAR SESIÓN</h1>
+  <form id="form-login" novalidate>
+    <div class="campo">
+      <label for="l-correo">Correo electrónico</label>
+      <input type="email" id="l-correo" required>
+    </div>
+    <div class="campo">
+      <label for="l-password">Contraseña</label>
+      <input type="password" id="l-password" required>
+    </div>
+    <p id="error-login" class="mensaje-error" style="display:none;"></p>
+    <button type="submit" class="btn btn-primario">Iniciar sesión</button>
+  </form>
+  <p class="cambio-formulario">¿No tienes cuenta? <a href="#" id="link-ir-registro">Regístrate</a></p>
+</div>
+
+<footer class="site-footer">
+  <div class="contenedor footer-cols">
+    <div>
+      <img src="img/logo/lactigo_logo_transparente.png" alt="Lactigo">
+      <p>Lácteos frescos que van contigo</p>
+      <p>© 2026 Lactigo</p>
+    </div>
+    <div>
+      <h3>Enlaces</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Síguenos</h3>
+      <p><a href="#">Facebook</a> · <a href="#">Instagram</a></p>
+      <p><a href="mailto:ayavpn.2025@gmail.com">ayavpn.2025@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <a href="politica-devoluciones.html">Política de devoluciones</a> ·
+    <a href="politica-privacidad.html">Política de privacidad</a> ·
+    <a href="condiciones-compra.html">Condiciones de compra</a>
+  </div>
+</footer>
+
+<script src="js/carrito-datos.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/common.js"></script>
+<script src="js/registro.js"></script>
+</body>
+</html>
