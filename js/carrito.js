@@ -55,8 +55,7 @@ function mostrarModalPago() {
   document.getElementById('modal-pago').innerHTML = `
     <div class="modal-fondo" style="position:fixed; inset:0; background:rgba(11,58,91,0.6); display:flex; align-items:center; justify-content:center; padding:20px; z-index:10;">
       <div style="background:#fff; border-radius:10px; padding:30px; max-width:420px; width:100%;">
-        <h2>Pago simulado</h2>
-        <p class="aviso-demo" style="margin:0 0 16px;">Sitio de demostración escolar: no se realiza ningún cobro real.</p>
+        <h2>Pagar con tarjeta</h2>
         <form id="form-pago">
           <div class="campo">
             <label for="pago-nombre">Nombre en la tarjeta</label>
