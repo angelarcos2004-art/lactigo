@@ -30,6 +30,8 @@ h1, h2, h3, h4 {
 
 a { color: var(--azul-marino); }
 
+button, input, select, textarea { font-family: 'Open Sans', Arial, sans-serif; font: inherit; }
+
 img { max-width: 100%; display: block; }
 
 .contenedor {
@@ -50,7 +52,7 @@ img { max-width: 100%; display: block; }
   flex-wrap: wrap;
 }
 
-.site-header .logo img { height: 48px; }
+.site-header .logo img { height: 60px; width: auto; }
 
 .main-nav ul {
   list-style: none;
@@ -199,6 +201,7 @@ section.seccion h2 { margin-bottom: 16px; }
 .tarjeta-producto .precio {
   color: var(--verde-oscuro);
   font-weight: 700;
+  margin-top: auto;
 }
 
 .tarjeta-producto a.nombre-link { text-decoration: none; color: var(--azul-marino); }
@@ -504,6 +507,7 @@ form textarea { resize: vertical; }
 @media (max-width: 480px) {
   .grid-productos, .grid-productos.col-3 { grid-template-columns: 1fr 1fr; }
   .site-header { flex-direction: column; justify-content: center; }
+  .site-header .logo img { height: 40px; }
   .main-nav ul { justify-content: center; }
   .nav-right { justify-content: center; white-space: normal; text-align: center; }
 }
