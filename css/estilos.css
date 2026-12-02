@@ -131,6 +131,12 @@ img { max-width: 100%; display: block; }
   object-fit: cover;
   object-position: right center;
 }
+.banner-principal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 55% 75% at center, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.9) 35%, rgba(255,255,255,0) 75%);
+}
 .banner-contenido {
   position: relative;
   height: 100%;
@@ -142,8 +148,6 @@ img { max-width: 100%; display: block; }
   justify-content: center;
   padding: 24px 32px;
   text-align: center;
-  background: rgba(255,255,255,0.85);
-  border-radius: var(--radio);
 }
 
 .banner-principal h1 { font-size: 2rem; margin-bottom: 8px; }
