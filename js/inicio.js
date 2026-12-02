@@ -23,4 +23,43 @@ document.addEventListener('DOMContentLoaded', () => {
     boton.textContent = 'Agregado ✓';
     setTimeout(() => { boton.textContent = 'Agregar al carrito'; }, 1200);
   });
+
+  document.getElementById('btn-suscribirme').addEventListener('click', mostrarModalSuscripcion);
 });
+
+function mostrarModalSuscripcion() {
+  const modal = document.getElementById('modal-suscripcion');
+  modal.innerHTML = `
+    <div class="modal-fondo" style="position:fixed; inset:0; background:rgba(11,58,91,0.6); display:flex; align-items:center; justify-content:center; padding:20px; z-index:10;">
+      <div style="background:#fff; border-radius:10px; padding:30px; max-width:420px; width:100%;">
+        <h2>Suscripción semanal</h2>
+        <form id="form-suscripcion">
+          <div class="campo">
+            <label for="suscripcion-correo">Correo electrónico</label>
+            <input type="email" id="suscripcion-correo" required>
+          </div>
+          <button type="submit" class="btn btn-primario">Confirmar suscripción</button>
+          <button type="button" class="btn btn-secundario" id="btn-cancelar-suscripcion">Cancelar</button>
+        </form>
+      </div>
+    </div>`;
+
+  document.getElementById('btn-cancelar-suscripcion').addEventListener('click', () => {
+    modal.innerHTML = '';
+  });
+
+  document.getElementById('form-suscripcion').addEventListener('submit', (e) => {
+    e.preventDefault();
+    modal.innerHTML = `
+      <div class="modal-fondo" style="position:fixed; inset:0; background:rgba(11,58,91,0.6); display:flex; align-items:center; justify-content:center; padding:20px; z-index:10;">
+        <div style="background:#fff; border-radius:10px; padding:30px; max-width:420px; width:100%; text-align:center;">
+          <h2>¡Listo!</h2>
+          <p>Te suscribiste a la entrega semanal con descuento. Te contactaremos a tu correo para confirmar los detalles.</p>
+          <button type="button" class="btn btn-primario" id="btn-cerrar-suscripcion">Cerrar</button>
+        </div>
+      </div>`;
+    document.getElementById('btn-cerrar-suscripcion').addEventListener('click', () => {
+      modal.innerHTML = '';
+    });
+  });
+}
