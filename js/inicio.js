@@ -25,7 +25,24 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   document.getElementById('btn-suscribirme').addEventListener('click', mostrarModalSuscripcion);
+  document.getElementById('btn-info-botellas').addEventListener('click', mostrarModalInfoBotellas);
 });
+
+function mostrarModalInfoBotellas() {
+  const modal = document.getElementById('modal-info-botellas');
+  modal.innerHTML = `
+    <div class="modal-fondo" style="position:fixed; inset:0; background:rgba(11,58,91,0.6); display:flex; align-items:center; justify-content:center; padding:20px; z-index:10;">
+      <div style="background:#fff; border-radius:10px; padding:30px; max-width:420px; width:100%; text-align:center;">
+        <h2>Regresa tu botella y obtén un descuento</h2>
+        <p>Nuestros lácteos se entregan en botellas de vidrio retornables. Entrega tu botella vacía y limpia al repartidor en tu próximo pedido y recibe un cupón de descuento para tu siguiente compra.</p>
+        <button type="button" class="btn btn-primario" id="btn-cerrar-info-botellas">Entendido</button>
+      </div>
+    </div>`;
+
+  document.getElementById('btn-cerrar-info-botellas').addEventListener('click', () => {
+    modal.innerHTML = '';
+  });
+}
 
 function mostrarModalSuscripcion() {
   const modal = document.getElementById('modal-suscripcion');
