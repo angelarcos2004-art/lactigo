@@ -131,26 +131,24 @@ img { max-width: 100%; display: block; }
   object-fit: cover;
   object-position: right center;
 }
-.banner-principal::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to right, var(--blanco) 0%, rgba(255,255,255,0.85) 35%, rgba(139,218,252,0.3) 70%);
-}
 .banner-contenido {
   position: relative;
   height: 100%;
-  max-width: 480px;
+  max-width: 560px;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
-  padding: 0 20px 0 40px;
-  text-align: left;
+  padding: 24px 32px;
+  text-align: center;
+  background: rgba(255,255,255,0.85);
+  border-radius: var(--radio);
 }
 
 .banner-principal h1 { font-size: 2rem; margin-bottom: 8px; }
 .banner-principal .lema-apoyo { margin-bottom: 24px; }
-.banner-principal .botones { display: flex; gap: 16px; flex-wrap: wrap; }
+.banner-principal .botones { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
 
 .aviso-demo {
   background: var(--gris-fondo);
@@ -417,7 +415,7 @@ form textarea { resize: vertical; }
 /* ---------- Registro ---------- */
 
 .tarjeta-cuenta {
-  max-width: 420px;
+  max-width: 480px;
   margin: 30px auto;
   border: 1px solid var(--gris-borde);
   border-radius: var(--radio);
@@ -430,7 +428,7 @@ form textarea { resize: vertical; }
 
 /* ---------- Preguntas frecuentes ---------- */
 
-.buscador-faq { margin: 20px; }
+.buscador-faq { margin: 20px auto; }
 .buscador-faq input {
   width: 100%;
   padding: 10px 14px;
@@ -488,9 +486,7 @@ form textarea { resize: vertical; }
 @media (max-width: 800px) {
   .banner-principal { height: auto; display: flex; flex-direction: column; }
   .banner-principal .banner-imagen { position: static; height: 200px; width: 100%; object-position: center; }
-  .banner-principal::before { display: none; }
-  .banner-contenido { max-width: none; height: auto; padding: 20px; text-align: center; }
-  .banner-principal .botones { justify-content: center; }
+  .banner-contenido { max-width: none; width: 100%; height: auto; padding: 20px; margin: 0; border-radius: 0; background: var(--blanco); }
   .foto-nosotros img { height: 200px; }
   .grid-productos { grid-template-columns: repeat(2, 1fr); }
   .grid-promos { grid-template-columns: 1fr; }
