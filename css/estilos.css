@@ -50,6 +50,7 @@ img { max-width: 100%; display: block; }
   padding: 12px 20px;
   border-bottom: 2px solid var(--gris-borde);
   flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(11,58,91,0.06);
 }
 
 .site-header .logo img { height: 60px; width: auto; }
@@ -99,7 +100,10 @@ img { max-width: 100%; display: block; }
   cursor: pointer;
   text-decoration: none;
   text-align: center;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
 }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(11,58,91,0.18); }
+.btn:active { transform: translateY(0); }
 
 .btn-primario {
   background: var(--verde);
@@ -184,6 +188,11 @@ section.seccion h2 { margin-bottom: 16px; }
   flex-direction: column;
   gap: 8px;
   background: var(--blanco);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.tarjeta-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(11,58,91,0.12);
 }
 
 .tarjeta-producto .btn { width: 100%; box-sizing: border-box; }
@@ -380,6 +389,11 @@ table.tabla-carrito .btn-quitar { background: none; border: none; color: #b00020
   border-radius: var(--radio);
   padding: 20px;
   text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.tarjeta-valor:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(11,58,91,0.12);
 }
 .tarjeta-valor .icono { font-size: 2rem; margin-bottom: 10px; }
 
