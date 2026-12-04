@@ -23,6 +23,19 @@ section.seccion, .layout-contacto, .layout-carrito, .foto-nosotros, .tarjeta-cue
   animation: entrada-suave 0.5s ease-out both;
 }
 
+.tarjeta-producto, .tarjeta-promo, .tarjeta-valor, .bloque-faq {
+  animation: entrada-suave 0.4s ease-out both;
+}
+.tarjeta-producto:nth-child(1), .tarjeta-promo:nth-child(1), .tarjeta-valor:nth-child(1), .bloque-faq:nth-child(1) { animation-delay: 0.05s; }
+.tarjeta-producto:nth-child(2), .tarjeta-promo:nth-child(2), .tarjeta-valor:nth-child(2), .bloque-faq:nth-child(2) { animation-delay: 0.15s; }
+.tarjeta-producto:nth-child(3), .tarjeta-valor:nth-child(3), .bloque-faq:nth-child(3) { animation-delay: 0.25s; }
+.tarjeta-producto:nth-child(4), .tarjeta-valor:nth-child(4), .bloque-faq:nth-child(4) { animation-delay: 0.35s; }
+.tarjeta-producto:nth-child(5) { animation-delay: 0.45s; }
+.tarjeta-producto:nth-child(6) { animation-delay: 0.55s; }
+.tarjeta-producto:nth-child(7) { animation-delay: 0.65s; }
+.tarjeta-producto:nth-child(8) { animation-delay: 0.75s; }
+.tarjeta-producto:nth-child(9) { animation-delay: 0.85s; }
+
 body {
   margin: 0;
   font-family: 'Open Sans', Arial, sans-serif;
