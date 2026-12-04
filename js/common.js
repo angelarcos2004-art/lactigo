@@ -60,13 +60,10 @@ function insigniasPagoHTML() {
 function insertarMetodosPagoFooter() {
   const legal = document.querySelector('.footer-legal');
   if (!legal) return;
-  const bloque = document.createElement('div');
-  bloque.className = 'metodos-pago-footer';
-  bloque.innerHTML = `
-    <h4>Métodos de pago</h4>
-    <div class="insignias-pago">${insigniasPagoHTML()}</div>
-    <p class="nota-pago-footer">Pagos simulados con fines de demostración. Tus datos no se guardan.</p>`;
-  legal.parentNode.insertBefore(bloque, legal);
+  const fila = document.createElement('div');
+  fila.className = 'insignias-pago';
+  fila.innerHTML = insigniasPagoHTML();
+  legal.prepend(fila);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
