@@ -493,6 +493,58 @@ form textarea { resize: vertical; }
 }
 .footer-legal a { color: var(--azul-marino); margin: 0 6px; text-decoration: none; }
 
+.metodos-pago-footer {
+  text-align: center;
+  padding: 14px 20px 10px;
+  border-top: 1px solid var(--azul-claro);
+}
+.metodos-pago-footer h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: var(--azul-marino);
+  margin: 0 0 10px;
+}
+.insignias-pago { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 9px; }
+.insignia-pago {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 10px;
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 6px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 12px;
+  color: var(--azul-marino);
+}
+.insignia-pago svg { flex-shrink: 0; }
+.nota-pago-footer { font-size: 12px; color: #6b7b85; margin: 10px 0 0; }
+
+.metodos-pago-carrito { margin-top: 14px; text-align: center; }
+.metodos-pago-carrito > span { display: block; font-size: 12px; color: var(--azul-marino); margin-bottom: 6px; }
+.metodos-pago-carrito .insignia-pago { height: 24px; padding: 0 6px; font-size: 10px; gap: 4px; }
+.metodos-pago-carrito .insignia-pago svg { width: 14px; height: 14px; }
+
+.pago-metodos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 16px 0; }
+.pago-metodo-opcion {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid var(--gris-borde);
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.pago-metodo-opcion input { accent-color: var(--verde); margin: 0; }
+.pago-metodo-opcion.seleccionado { border-color: var(--verde); background: var(--gris-fondo); }
+.pago-metodo-opcion svg { flex-shrink: 0; color: var(--azul-marino); }
+
+.caja-pago-info { background: var(--gris-fondo); border: 1px solid var(--gris-borde); border-radius: 8px; padding: 14px; margin: 14px 0; font-size: 0.9rem; }
+.caja-pago-info .dato { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.caja-pago-info .dato strong { color: var(--azul-marino); text-align: right; }
+
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 800px) {
@@ -510,6 +562,7 @@ form textarea { resize: vertical; }
   .panel-filtros { width: 100%; flex: none; }
   .resultados-catalogo { width: 100%; }
   .grid-productos.col-3 { grid-template-columns: repeat(2, 1fr); }
+  .pago-metodos { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {
